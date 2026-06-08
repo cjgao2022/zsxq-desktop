@@ -1,0 +1,51 @@
+/* 知识星球桌面端 — 注入样式 */
+
+.zsxq-export-bar {
+  display: flex;
+  gap: 8px;
+  padding: 6px 0 2px;
+  align-items: center;
+}
+
+.zsxq-export-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #6b7280;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.15s, color 0.15s;
+  font-family: inherit;
+}
+
+.zsxq-export-btn:hover {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.zsxq-export-btn svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.zsxq-toast {
+  position: fixed;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 13px;
+  z-index: 99999;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}

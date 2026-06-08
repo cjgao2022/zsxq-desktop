@@ -1,0 +1,16 @@
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 调试日志
+inject_debug.log
+
+# 系统
+.DS_Store
+Thumbs.db
